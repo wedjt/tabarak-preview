@@ -37,7 +37,7 @@ The contact form
   dashboard (Formspree, form "Tabarak Press Contact", Settings, recipients);
   the endpoint in that action attribute does not change. To move to a
   different form service, change only that action URL, and update the field
-  names (name, email, subject, message) to whatever that service expects.
+  names (name, email, subject_line, message) to whatever that service expects.
   Formspree sends to a verified address only: add info@tabarakpress.com under
   Linked Emails on the Formspree account page and verify it from that inbox.
 
