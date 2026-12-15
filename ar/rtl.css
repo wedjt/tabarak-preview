@@ -1,0 +1,2 @@
+/* Arabic RTL adjustments */
+html[dir="rtl"] body{font-family:"Cairo","El Messiri",system-ui,sans-serif}
